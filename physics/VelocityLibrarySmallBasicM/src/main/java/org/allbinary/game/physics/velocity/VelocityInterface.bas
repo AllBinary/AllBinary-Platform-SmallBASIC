@@ -1,0 +1,18 @@
+REM jpackage org.allbinary.game.physics.velocity
+REM jinterface VelocityInterface extends BasicVelocityInterface
+REM jabstract VelocityInterface getMaxForwardVelocity_0
+REM jabstract VelocityInterface getMaxReverseVelocity_0
+REM jabstract VelocityInterface limitMaxXYForwardVelocity_0
+REM jabstract VelocityInterface limitMaxXYReverseVelocity_0
+REM jabstract VelocityInterface limitXYToForwardAndReverseMaxVelocity_0
+REM jabstract VelocityInterface limitMaxXYVelocity_1
+REM jabstract VelocityInterface setMaxForwardVelocity_1
+REM jabstract VelocityInterface setMaxReverseVelocity_1
+REM jglobal VelocityInterface__sinit 0
+func VelocityInterface__clinit()
+  if (VelocityInterface__sinit <> 0) then VelocityInterface__clinit = 0 : exit func
+  VelocityInterface__sinit = 1
+  VelocityInterface__clinit = 0 : exit func
+  VelocityInterface__clinit = 0
+end
+

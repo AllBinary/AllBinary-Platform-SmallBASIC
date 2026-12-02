@@ -1,0 +1,11 @@
+REM jpackage org.allbinary.animation
+REM jinterface ProceduralAnimationInterfaceFactoryInterface extends BasicAnimationInterfaceFactoryInterface
+REM jabstract ProceduralAnimationInterfaceFactoryInterface getInstanceAnimation_1
+REM jglobal ProceduralAnimationInterfaceFactoryInterface__sinit 0
+func ProceduralAnimationInterfaceFactoryInterface__clinit()
+  if (ProceduralAnimationInterfaceFactoryInterface__sinit <> 0) then ProceduralAnimationInterfaceFactoryInterface__clinit = 0 : exit func
+  ProceduralAnimationInterfaceFactoryInterface__sinit = 1
+  ProceduralAnimationInterfaceFactoryInterface__clinit = 0 : exit func
+  ProceduralAnimationInterfaceFactoryInterface__clinit = 0
+end
+

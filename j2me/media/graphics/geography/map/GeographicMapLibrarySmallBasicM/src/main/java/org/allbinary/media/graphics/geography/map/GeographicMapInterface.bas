@@ -1,0 +1,24 @@
+REM jpackage org.allbinary.media.graphics.geography.map
+REM jinterface GeographicMapInterface
+REM jabstract GeographicMapInterface getId_0
+REM jabstract GeographicMapInterface getName_0
+REM jabstract GeographicMapInterface reset_0
+REM jabstract GeographicMapInterface getAllBinaryTiledLayer_0
+REM jabstract GeographicMapInterface getCellPositionsAt_3
+REM jabstract GeographicMapInterface getCellPositionAtXY_2
+REM jabstract GeographicMapInterface getCellPositionAtXYNoThrow_2
+REM jabstract GeographicMapInterface getCellTypeFromMapCellTypeInt_1
+REM jabstract GeographicMapInterface getCellTypeAtXY_2
+REM jabstract GeographicMapInterface getCellTypeAt_1
+REM jabstract GeographicMapInterface getGeographicMapCellPositionFactory_0
+REM jabstract GeographicMapInterface getGeographicMapCellPositionFactoryInterface_0
+REM jabstract GeographicMapInterface getForegroundBasicColor_0
+REM jabstract GeographicMapInterface getBackgroundBasicColor_0
+REM jglobal GeographicMapInterface__sinit 0
+func GeographicMapInterface__clinit()
+  if (GeographicMapInterface__sinit <> 0) then GeographicMapInterface__clinit = 0 : exit func
+  GeographicMapInterface__sinit = 1
+  GeographicMapInterface__clinit = 0 : exit func
+  GeographicMapInterface__clinit = 0
+end
+

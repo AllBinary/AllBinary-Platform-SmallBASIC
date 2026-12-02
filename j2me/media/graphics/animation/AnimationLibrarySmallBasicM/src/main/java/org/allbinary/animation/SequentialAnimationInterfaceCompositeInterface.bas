@@ -1,0 +1,10 @@
+REM jpackage org.allbinary.animation
+REM jinterface SequentialAnimationInterfaceCompositeInterface extends IndexedAnimationInterfaceCompositeInterface
+REM jglobal SequentialAnimationInterfaceCompositeInterface__sinit 0
+func SequentialAnimationInterfaceCompositeInterface__clinit()
+  if (SequentialAnimationInterfaceCompositeInterface__sinit <> 0) then SequentialAnimationInterfaceCompositeInterface__clinit = 0 : exit func
+  SequentialAnimationInterfaceCompositeInterface__sinit = 1
+  SequentialAnimationInterfaceCompositeInterface__clinit = 0 : exit func
+  SequentialAnimationInterfaceCompositeInterface__clinit = 0
+end
+

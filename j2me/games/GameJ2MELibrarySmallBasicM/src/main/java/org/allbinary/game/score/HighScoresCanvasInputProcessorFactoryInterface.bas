@@ -1,0 +1,11 @@
+REM jpackage org.allbinary.game.score
+REM jinterface HighScoresCanvasInputProcessorFactoryInterface
+REM jabstract HighScoresCanvasInputProcessorFactoryInterface getInstance_1
+REM jglobal HighScoresCanvasInputProcessorFactoryInterface__sinit 0
+func HighScoresCanvasInputProcessorFactoryInterface__clinit()
+  if (HighScoresCanvasInputProcessorFactoryInterface__sinit <> 0) then HighScoresCanvasInputProcessorFactoryInterface__clinit = 0 : exit func
+  HighScoresCanvasInputProcessorFactoryInterface__sinit = 1
+  HighScoresCanvasInputProcessorFactoryInterface__clinit = 0 : exit func
+  HighScoresCanvasInputProcessorFactoryInterface__clinit = 0
+end
+

@@ -1,0 +1,33 @@
+REM jpackage org.allbinary.business.user.commerce.money.payment.gateway.transaction
+REM jinterface TransactionResultInterface
+REM jabstract TransactionResultInterface toString_0
+REM jabstract TransactionResultInterface getValues_0
+REM jabstract TransactionResultInterface getResult_0
+REM jabstract TransactionResultInterface getPnRef_0
+REM jabstract TransactionResultInterface getRespMsg_0
+REM jabstract TransactionResultInterface getAvsAddr_0
+REM jabstract TransactionResultInterface getAvsZip_0
+REM jabstract TransactionResultInterface getOrigResult_0
+REM jabstract TransactionResultInterface getStatus_0
+REM jabstract TransactionResultInterface getFraudCode_0
+REM jabstract TransactionResultInterface getFraudMsg_0
+REM jabstract TransactionResultInterface getErrCode_0
+REM jabstract TransactionResultInterface getScore_0
+REM jabstract TransactionResultInterface getReason1_0
+REM jabstract TransactionResultInterface getReason2_0
+REM jabstract TransactionResultInterface getReason3_0
+REM jabstract TransactionResultInterface getException1_0
+REM jabstract TransactionResultInterface getException2_0
+REM jabstract TransactionResultInterface getException3_0
+REM jabstract TransactionResultInterface getException4_0
+REM jabstract TransactionResultInterface getException5_0
+REM jabstract TransactionResultInterface getException6_0
+REM jabstract TransactionResultInterface getException7_0
+REM jglobal TransactionResultInterface__sinit 0
+func TransactionResultInterface__clinit()
+  if (TransactionResultInterface__sinit <> 0) then TransactionResultInterface__clinit = 0 : exit func
+  TransactionResultInterface__sinit = 1
+  TransactionResultInterface__clinit = 0 : exit func
+  TransactionResultInterface__clinit = 0
+end
+

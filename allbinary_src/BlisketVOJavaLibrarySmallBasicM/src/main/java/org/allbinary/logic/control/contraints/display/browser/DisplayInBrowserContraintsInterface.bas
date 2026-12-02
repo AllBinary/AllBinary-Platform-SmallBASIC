@@ -1,0 +1,18 @@
+REM jpackage org.allbinary.logic.control.contraints.display.browser
+REM jinterface DisplayInBrowserContraintsInterface
+REM jabstract DisplayInBrowserContraintsInterface isMountable_0
+REM jabstract DisplayInBrowserContraintsInterface isFrameable_0
+REM jabstract DisplayInBrowserContraintsInterface isQuickFrameable_0
+REM jabstract DisplayInBrowserContraintsInterface setMountable_1
+REM jabstract DisplayInBrowserContraintsInterface setFrameable_1
+REM jabstract DisplayInBrowserContraintsInterface setQuickFrameable_1
+REM jabstract DisplayInBrowserContraintsInterface setMountedLink_1
+REM jabstract DisplayInBrowserContraintsInterface getMountedLink_0
+REM jglobal DisplayInBrowserContraintsInterface__sinit 0
+func DisplayInBrowserContraintsInterface__clinit()
+  if (DisplayInBrowserContraintsInterface__sinit <> 0) then DisplayInBrowserContraintsInterface__clinit = 0 : exit func
+  DisplayInBrowserContraintsInterface__sinit = 1
+  DisplayInBrowserContraintsInterface__clinit = 0 : exit func
+  DisplayInBrowserContraintsInterface__clinit = 0
+end
+

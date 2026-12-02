@@ -1,0 +1,57 @@
+REM jpackage org.allbinary.game.collision
+REM jclass CollidableAlwaysPickupNeverCollideBehaviorFactory extends CollidableBaseBehaviorFactory
+REM jfield CollidableAlwaysPickupNeverCollideBehaviorFactory instance
+REM jglobal CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit 0
+REM jglobal CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC 0
+func CollidableAlwaysPickupNeverCollideBehaviorFactory__sget_instanceC()
+  jv = CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit()
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__sget_instanceC = CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC : exit func
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__sget_instanceC = 0
+end
+func CollidableAlwaysPickupNeverCollideBehaviorFactory__sset_instanceC(v)
+  jv = CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit()
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC = v
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__sset_instanceC = v : exit func
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__sset_instanceC = 0
+end
+func CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit()
+  if (CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit <> 0) then CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit = 0 : exit func
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit = 1
+  jv = CollidableBaseBehaviorFactory__clinit()
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC = CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0()
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit = 0 : exit func
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit = 0
+end
+func CollidableAlwaysPickupNeverCollideBehaviorFactory__initFields(this)
+  jv = CollidableAlwaysPickupNeverCollideBehaviorFactory__uset_instance(this, CollidableAlwaysPickupNeverCollideBehavior__new_0())
+  if (jexc <> 0) then CollidableAlwaysPickupNeverCollideBehaviorFactory__initFields = 0 : exit func
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__initFields = 0 : exit func
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__initFields = 0
+end
+func CollidableAlwaysPickupNeverCollideBehaviorFactory__init_0(this)
+  jv = CollidableBaseBehaviorFactory__init_0(this)
+  if (jexc <> 0) then CollidableAlwaysPickupNeverCollideBehaviorFactory__init_0 = 0 : exit func
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__init_0 = CollidableAlwaysPickupNeverCollideBehaviorFactory__initFields(this) : exit func
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__init_0 = 0
+end
+func CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0()
+  local this
+  jv = CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit()
+  this = jnew(jcid_CollidableAlwaysPickupNeverCollideBehaviorFactory, jsize_CollidableAlwaysPickupNeverCollideBehaviorFactory)
+  jv = CollidableAlwaysPickupNeverCollideBehaviorFactory__init_0(this)
+  if (jexc <> 0) then CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0 = 0 : exit func
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0 = this : exit func
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0 = 0
+end
+func CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0()
+  jv = CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit()
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0 = CollidableAlwaysPickupNeverCollideBehaviorFactory__sget_instanceC() : exit func
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0 = 0 : exit func
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0 = 0
+end
+func CollidableAlwaysPickupNeverCollideBehaviorFactory__m_createBehavior_0(this)
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__m_createBehavior_0 = CollidableAlwaysPickupNeverCollideBehaviorFactory__uget_instance(this) : exit func
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__m_createBehavior_0 = 0 : exit func
+  CollidableAlwaysPickupNeverCollideBehaviorFactory__m_createBehavior_0 = 0
+end
+

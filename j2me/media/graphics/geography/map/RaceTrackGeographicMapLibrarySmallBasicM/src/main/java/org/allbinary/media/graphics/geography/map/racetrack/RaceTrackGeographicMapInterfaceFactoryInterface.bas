@@ -1,0 +1,12 @@
+REM jpackage org.allbinary.media.graphics.geography.map.racetrack
+REM jinterface RaceTrackGeographicMapInterfaceFactoryInterface
+REM jabstract RaceTrackGeographicMapInterfaceFactoryInterface getLevelInstance_1
+REM jabstract RaceTrackGeographicMapInterfaceFactoryInterface getTrackInstance_1
+REM jglobal RaceTrackGeographicMapInterfaceFactoryInterface__sinit 0
+func RaceTrackGeographicMapInterfaceFactoryInterface__clinit()
+  if (RaceTrackGeographicMapInterfaceFactoryInterface__sinit <> 0) then RaceTrackGeographicMapInterfaceFactoryInterface__clinit = 0 : exit func
+  RaceTrackGeographicMapInterfaceFactoryInterface__sinit = 1
+  RaceTrackGeographicMapInterfaceFactoryInterface__clinit = 0 : exit func
+  RaceTrackGeographicMapInterfaceFactoryInterface__clinit = 0
+end
+

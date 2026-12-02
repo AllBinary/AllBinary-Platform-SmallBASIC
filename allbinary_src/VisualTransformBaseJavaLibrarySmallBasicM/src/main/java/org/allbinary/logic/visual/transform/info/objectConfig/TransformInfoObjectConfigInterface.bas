@@ -1,0 +1,22 @@
+REM jpackage org.allbinary.logic.visual.transform.info.objectConfig
+REM jinterface TransformInfoObjectConfigInterface extends DomDocumentMappingInterface
+REM jabstract TransformInfoObjectConfigInterface containsView_1
+REM jabstract TransformInfoObjectConfigInterface getName_0
+REM jabstract TransformInfoObjectConfigInterface getTransformsGroup_1
+REM jabstract TransformInfoObjectConfigInterface getTransforms_0
+REM jabstract TransformInfoObjectConfigInterface getParentTransforms_0
+REM jabstract TransformInfoObjectConfigInterface getGroupTransforms_0
+REM jabstract TransformInfoObjectConfigInterface getOutputTypeName_0
+REM jabstract TransformInfoObjectConfigInterface setOutputTypeName_1
+REM jabstract TransformInfoObjectConfigInterface getInputOutputTypeName_0
+REM jabstract TransformInfoObjectConfigInterface getInputOutputTypeFile_0
+REM jabstract TransformInfoObjectConfigInterface getImportUriPath_0
+REM jabstract TransformInfoObjectConfigInterface toString_0
+REM jglobal TransformInfoObjectConfigInterface__sinit 0
+func TransformInfoObjectConfigInterface__clinit()
+  if (TransformInfoObjectConfigInterface__sinit <> 0) then TransformInfoObjectConfigInterface__clinit = 0 : exit func
+  TransformInfoObjectConfigInterface__sinit = 1
+  TransformInfoObjectConfigInterface__clinit = 0 : exit func
+  TransformInfoObjectConfigInterface__clinit = 0
+end
+

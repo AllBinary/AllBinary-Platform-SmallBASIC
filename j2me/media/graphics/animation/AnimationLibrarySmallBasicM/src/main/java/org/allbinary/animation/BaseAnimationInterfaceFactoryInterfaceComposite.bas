@@ -1,0 +1,60 @@
+REM jpackage org.allbinary.animation
+REM jclass BaseAnimationInterfaceFactoryInterfaceComposite extends Object implements AnimationInterfaceFactoryInterface
+REM jfield BaseAnimationInterfaceFactoryInterfaceComposite basicAnimationInterfaceFactoryInterfaceArray
+REM jglobal BaseAnimationInterfaceFactoryInterfaceComposite__sinit 0
+func BaseAnimationInterfaceFactoryInterfaceComposite__clinit()
+  if (BaseAnimationInterfaceFactoryInterfaceComposite__sinit <> 0) then BaseAnimationInterfaceFactoryInterfaceComposite__clinit = 0 : exit func
+  BaseAnimationInterfaceFactoryInterfaceComposite__sinit = 1
+  jv = Object__clinit()
+  BaseAnimationInterfaceFactoryInterfaceComposite__clinit = 0 : exit func
+  BaseAnimationInterfaceFactoryInterfaceComposite__clinit = 0
+end
+func BaseAnimationInterfaceFactoryInterfaceComposite__initFields(this)
+  BaseAnimationInterfaceFactoryInterfaceComposite__initFields = 0 : exit func
+  BaseAnimationInterfaceFactoryInterfaceComposite__initFields = 0
+end
+func BaseAnimationInterfaceFactoryInterfaceComposite__init_1(this, p_basicAnimationInterfaceFactoryInterfaceArray)
+  local l_basicAnimationInterfaceFactoryInterfaceArray
+  l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray
+  jv = Object__init_0(this)
+  if (jexc <> 0) then BaseAnimationInterfaceFactoryInterfaceComposite__init_1 = 0 : exit func
+  jv = BaseAnimationInterfaceFactoryInterfaceComposite__initFields(this)
+  jv = BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray(this, l_basicAnimationInterfaceFactoryInterfaceArray)
+  BaseAnimationInterfaceFactoryInterfaceComposite__init_1 = 0 : exit func
+  BaseAnimationInterfaceFactoryInterfaceComposite__init_1 = 0
+end
+func BaseAnimationInterfaceFactoryInterfaceComposite__new_1(p_basicAnimationInterfaceFactoryInterfaceArray)
+  local this
+  jv = BaseAnimationInterfaceFactoryInterfaceComposite__clinit()
+  this = jnew(jcid_BaseAnimationInterfaceFactoryInterfaceComposite, jsize_BaseAnimationInterfaceFactoryInterfaceComposite)
+  jv = BaseAnimationInterfaceFactoryInterfaceComposite__init_1(this, p_basicAnimationInterfaceFactoryInterfaceArray)
+  if (jexc <> 0) then BaseAnimationInterfaceFactoryInterfaceComposite__new_1 = 0 : exit func
+  BaseAnimationInterfaceFactoryInterfaceComposite__new_1 = this : exit func
+  BaseAnimationInterfaceFactoryInterfaceComposite__new_1 = 0
+end
+func BaseAnimationInterfaceFactoryInterfaceComposite__m_getInstance_1__pI(this, p_instanceId)
+  local l_instanceId
+  l_instanceId = p_instanceId
+  BaseAnimationInterfaceFactoryInterfaceComposite__m_getInstance_1__pI = jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0) : exit func
+  BaseAnimationInterfaceFactoryInterfaceComposite__m_getInstance_1__pI = 0 : exit func
+  BaseAnimationInterfaceFactoryInterfaceComposite__m_getInstance_1__pI = 0
+end
+func BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterfaceFactoryInterfaceArray_0(this)
+  BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterfaceFactoryInterfaceArray_0 = BaseAnimationInterfaceFactoryInterfaceComposite__uget_basicAnimationInterfaceFactoryInterfaceArray(this) : exit func
+  BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterfaceFactoryInterfaceArray_0 = 0 : exit func
+  BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterfaceFactoryInterfaceArray_0 = 0
+end
+func BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA(this, p_basicAnimationInterfaceFactoryInterfaceArray)
+  local l_basicAnimationInterfaceFactoryInterfaceArray
+  l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray
+  jv = BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray(this, l_basicAnimationInterfaceFactoryInterfaceArray)
+  BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA = 0 : exit func
+  BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA = 0
+end
+func BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(this, p_scaleProperties)
+  local l_scaleProperties
+  l_scaleProperties = p_scaleProperties
+  BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO = 0 : exit func
+  BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO = 0
+end
+

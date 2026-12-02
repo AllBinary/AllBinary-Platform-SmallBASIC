@@ -1,0 +1,33 @@
+REM jpackage org.allbinary.business.advertisement
+REM jinterface AdvertisementInterface
+REM jabstract AdvertisementInterface getArtist_0
+REM jabstract AdvertisementInterface getArtistLink_0
+REM jabstract AdvertisementInterface getTitle_0
+REM jabstract AdvertisementInterface getDateAdded_0
+REM jabstract AdvertisementInterface getDirectory_0
+REM jabstract AdvertisementInterface getFramedLink_0
+REM jabstract AdvertisementInterface getListPrice_0
+REM jabstract AdvertisementInterface getOurPrice_0
+REM jabstract AdvertisementInterface getRank_0
+REM jabstract AdvertisementInterface getImage_0
+REM jabstract AdvertisementInterface getProduct_0
+REM jabstract AdvertisementInterface getThumbnail_0
+REM jabstract AdvertisementInterface getDisplayInBrowserContraintsInterface_0
+REM jabstract AdvertisementInterface setArtist_1
+REM jabstract AdvertisementInterface setArtistLink_1
+REM jabstract AdvertisementInterface setTitle_1
+REM jabstract AdvertisementInterface setDateAdded_1
+REM jabstract AdvertisementInterface setDirectory_1
+REM jabstract AdvertisementInterface setFramedLink_1
+REM jabstract AdvertisementInterface setRank_1
+REM jabstract AdvertisementInterface setImage_1
+REM jabstract AdvertisementInterface setProduct_1
+REM jabstract AdvertisementInterface setThumbnail_1
+REM jglobal AdvertisementInterface__sinit 0
+func AdvertisementInterface__clinit()
+  if (AdvertisementInterface__sinit <> 0) then AdvertisementInterface__clinit = 0 : exit func
+  AdvertisementInterface__sinit = 1
+  AdvertisementInterface__clinit = 0 : exit func
+  AdvertisementInterface__clinit = 0
+end
+

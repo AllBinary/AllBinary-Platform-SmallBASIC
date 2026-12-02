@@ -1,0 +1,20 @@
+REM jpackage org.allbinary.input.motion.gesture.observer
+REM jinterface MotionGestureEventListener extends BaseMotionGestureEventListener
+REM jabstract MotionGestureEventListener onPressedMotionGestureEvent_1
+REM jabstract MotionGestureEventListener onUpMotionGestureEvent_1
+REM jabstract MotionGestureEventListener onDownMotionGestureEvent_1
+REM jabstract MotionGestureEventListener onLeftMotionGestureEvent_1
+REM jabstract MotionGestureEventListener onRightMotionGestureEvent_1
+REM jabstract MotionGestureEventListener onDiagonalDownRightMotionGestureEvent_1
+REM jabstract MotionGestureEventListener onDiagonalDownLeftMotionGestureEvent_1
+REM jabstract MotionGestureEventListener onDiagonalUpRightMotionGestureEvent_1
+REM jabstract MotionGestureEventListener onDiagonalUpLeftMotionGestureEvent_1
+REM jabstract MotionGestureEventListener released_1
+REM jglobal MotionGestureEventListener__sinit 0
+func MotionGestureEventListener__clinit()
+  if (MotionGestureEventListener__sinit <> 0) then MotionGestureEventListener__clinit = 0 : exit func
+  MotionGestureEventListener__sinit = 1
+  MotionGestureEventListener__clinit = 0 : exit func
+  MotionGestureEventListener__clinit = 0
+end
+

@@ -1,0 +1,15 @@
+REM jpackage org.allbinary.business.context.modules.storefront.statistics.orders.history
+REM jinterface StoreFrontOrdersHistoryStatisticsInterface extends TableMappingInterface
+REM jabstract StoreFrontOrdersHistoryStatisticsInterface getNumberOfOrders_0
+REM jabstract StoreFrontOrdersHistoryStatisticsInterface getSubTotal_0
+REM jabstract StoreFrontOrdersHistoryStatisticsInterface getShippingCost_0
+REM jabstract StoreFrontOrdersHistoryStatisticsInterface getTaxes_0
+REM jabstract StoreFrontOrdersHistoryStatisticsInterface getTotal_0
+REM jglobal StoreFrontOrdersHistoryStatisticsInterface__sinit 0
+func StoreFrontOrdersHistoryStatisticsInterface__clinit()
+  if (StoreFrontOrdersHistoryStatisticsInterface__sinit <> 0) then StoreFrontOrdersHistoryStatisticsInterface__clinit = 0 : exit func
+  StoreFrontOrdersHistoryStatisticsInterface__sinit = 1
+  StoreFrontOrdersHistoryStatisticsInterface__clinit = 0 : exit func
+  StoreFrontOrdersHistoryStatisticsInterface__clinit = 0
+end
+

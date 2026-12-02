@@ -1,0 +1,13 @@
+REM jpackage org.allbinary.data.tables.advertisement.campaign.internal
+REM jinterface AdvertisementCampaignInternalEntityInterface extends BasicDataTableInterface
+REM jabstract AdvertisementCampaignInternalEntityInterface delete_1
+REM jabstract AdvertisementCampaignInternalEntityInterface insert_1
+REM jabstract AdvertisementCampaignInternalEntityInterface update_1
+REM jglobal AdvertisementCampaignInternalEntityInterface__sinit 0
+func AdvertisementCampaignInternalEntityInterface__clinit()
+  if (AdvertisementCampaignInternalEntityInterface__sinit <> 0) then AdvertisementCampaignInternalEntityInterface__clinit = 0 : exit func
+  AdvertisementCampaignInternalEntityInterface__sinit = 1
+  AdvertisementCampaignInternalEntityInterface__clinit = 0 : exit func
+  AdvertisementCampaignInternalEntityInterface__clinit = 0
+end
+

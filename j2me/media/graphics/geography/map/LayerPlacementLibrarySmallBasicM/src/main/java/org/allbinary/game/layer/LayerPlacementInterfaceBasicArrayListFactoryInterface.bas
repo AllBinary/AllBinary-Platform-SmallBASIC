@@ -1,0 +1,12 @@
+REM jpackage org.allbinary.game.layer
+REM jinterface LayerPlacementInterfaceBasicArrayListFactoryInterface
+REM jabstract LayerPlacementInterfaceBasicArrayListFactoryInterface getInstance_0
+REM jabstract LayerPlacementInterfaceBasicArrayListFactoryInterface getOnDemandResources_0
+REM jglobal LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit 0
+func LayerPlacementInterfaceBasicArrayListFactoryInterface__clinit()
+  if (LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit <> 0) then LayerPlacementInterfaceBasicArrayListFactoryInterface__clinit = 0 : exit func
+  LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit = 1
+  LayerPlacementInterfaceBasicArrayListFactoryInterface__clinit = 0 : exit func
+  LayerPlacementInterfaceBasicArrayListFactoryInterface__clinit = 0
+end
+

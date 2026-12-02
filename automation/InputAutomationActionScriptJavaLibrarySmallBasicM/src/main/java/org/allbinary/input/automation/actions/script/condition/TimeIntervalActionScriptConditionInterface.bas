@@ -1,0 +1,12 @@
+REM jpackage org.allbinary.input.automation.actions.script.condition
+REM jinterface TimeIntervalActionScriptConditionInterface
+REM jabstract TimeIntervalActionScriptConditionInterface getTimeDelayHelper_0
+REM jabstract TimeIntervalActionScriptConditionInterface log_0
+REM jglobal TimeIntervalActionScriptConditionInterface__sinit 0
+func TimeIntervalActionScriptConditionInterface__clinit()
+  if (TimeIntervalActionScriptConditionInterface__sinit <> 0) then TimeIntervalActionScriptConditionInterface__clinit = 0 : exit func
+  TimeIntervalActionScriptConditionInterface__sinit = 1
+  TimeIntervalActionScriptConditionInterface__clinit = 0 : exit func
+  TimeIntervalActionScriptConditionInterface__clinit = 0
+end
+

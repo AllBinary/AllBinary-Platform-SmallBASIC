@@ -1,0 +1,14 @@
+REM jpackage org.allbinary.game.layer
+REM jinterface GeographicMapCellPositionAreaInterface
+REM jabstract GeographicMapCellPositionAreaInterface getNextSurroundingGeographicMapCellPosition_0
+REM jabstract GeographicMapCellPositionAreaInterface getOccupyingGeographicMapCellPositionList_0
+REM jabstract GeographicMapCellPositionAreaInterface getSurroundingGeographicMapCellPositionList_0
+REM jabstract GeographicMapCellPositionAreaInterface update_1
+REM jglobal GeographicMapCellPositionAreaInterface__sinit 0
+func GeographicMapCellPositionAreaInterface__clinit()
+  if (GeographicMapCellPositionAreaInterface__sinit <> 0) then GeographicMapCellPositionAreaInterface__clinit = 0 : exit func
+  GeographicMapCellPositionAreaInterface__sinit = 1
+  GeographicMapCellPositionAreaInterface__clinit = 0 : exit func
+  GeographicMapCellPositionAreaInterface__clinit = 0
+end
+

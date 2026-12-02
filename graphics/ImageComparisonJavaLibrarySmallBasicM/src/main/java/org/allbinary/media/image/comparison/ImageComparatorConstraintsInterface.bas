@@ -1,0 +1,16 @@
+REM jpackage org.allbinary.media.image.comparison
+REM jinterface ImageComparatorConstraintsInterface
+REM jabstract ImageComparatorConstraintsInterface getMaxNonMatchingPixelDeltas_0
+REM jabstract ImageComparatorConstraintsInterface isCollisionWithAvoidRectangles_1
+REM jabstract ImageComparatorConstraintsInterface isCollisionWithAvoidRectangles_1
+REM jabstract ImageComparatorConstraintsInterface isColorAllowed_3
+REM jabstract ImageComparatorConstraintsInterface isImageValid_1
+REM jabstract ImageComparatorConstraintsInterface isFrameAllowed_1
+REM jglobal ImageComparatorConstraintsInterface__sinit 0
+func ImageComparatorConstraintsInterface__clinit()
+  if (ImageComparatorConstraintsInterface__sinit <> 0) then ImageComparatorConstraintsInterface__clinit = 0 : exit func
+  ImageComparatorConstraintsInterface__sinit = 1
+  ImageComparatorConstraintsInterface__clinit = 0 : exit func
+  ImageComparatorConstraintsInterface__clinit = 0
+end
+

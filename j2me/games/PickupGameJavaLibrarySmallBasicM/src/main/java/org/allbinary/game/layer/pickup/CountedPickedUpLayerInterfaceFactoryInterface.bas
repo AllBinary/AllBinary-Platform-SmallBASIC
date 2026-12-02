@@ -1,0 +1,12 @@
+REM jpackage org.allbinary.game.layer.pickup
+REM jinterface CountedPickedUpLayerInterfaceFactoryInterface extends PickedUpLayerInterfaceFactoryInterface LayerInterfaceFactoryInterface
+REM jabstract CountedPickedUpLayerInterfaceFactoryInterface getId_0
+REM jabstract CountedPickedUpLayerInterfaceFactoryInterface getTotal_0
+REM jglobal CountedPickedUpLayerInterfaceFactoryInterface__sinit 0
+func CountedPickedUpLayerInterfaceFactoryInterface__clinit()
+  if (CountedPickedUpLayerInterfaceFactoryInterface__sinit <> 0) then CountedPickedUpLayerInterfaceFactoryInterface__clinit = 0 : exit func
+  CountedPickedUpLayerInterfaceFactoryInterface__sinit = 1
+  CountedPickedUpLayerInterfaceFactoryInterface__clinit = 0 : exit func
+  CountedPickedUpLayerInterfaceFactoryInterface__clinit = 0
+end
+

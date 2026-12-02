@@ -1,0 +1,37 @@
+REM jpackage org.allbinary.business.user.commerce.inventory.order
+REM jinterface OrderHistoryInterface
+REM jabstract OrderHistoryInterface setUserName_1
+REM jabstract OrderHistoryInterface setDefaultShippingAddress_1
+REM jabstract OrderHistoryInterface setBillingAddress_1
+REM jabstract OrderHistoryInterface setPaymentInfo_1
+REM jabstract OrderHistoryInterface setShipDate_1
+REM jabstract OrderHistoryInterface setOrderDate_1
+REM jabstract OrderHistoryInterface setTransDate_1
+REM jabstract OrderHistoryInterface setCancelDate_1
+REM jabstract OrderHistoryInterface setStatus_1
+REM jabstract OrderHistoryInterface setSubTotal_1
+REM jabstract OrderHistoryInterface setShippingCost_1
+REM jabstract OrderHistoryInterface setTaxes_1
+REM jabstract OrderHistoryInterface setTotal_1
+REM jabstract OrderHistoryInterface getUserName_0
+REM jabstract OrderHistoryInterface getShippingAddress_0
+REM jabstract OrderHistoryInterface getBillingAddress_0
+REM jabstract OrderHistoryInterface getPaymentInfo_0
+REM jabstract OrderHistoryInterface getShipDate_0
+REM jabstract OrderHistoryInterface getOrderDate_0
+REM jabstract OrderHistoryInterface getTransDate_0
+REM jabstract OrderHistoryInterface getCancelDate_0
+REM jabstract OrderHistoryInterface getStatus_0
+REM jabstract OrderHistoryInterface getSubTotal_0
+REM jabstract OrderHistoryInterface getShippingCost_0
+REM jabstract OrderHistoryInterface getTaxes_0
+REM jabstract OrderHistoryInterface getTotal_0
+REM jabstract OrderHistoryInterface getPaymentMethod_0
+REM jglobal OrderHistoryInterface__sinit 0
+func OrderHistoryInterface__clinit()
+  if (OrderHistoryInterface__sinit <> 0) then OrderHistoryInterface__clinit = 0 : exit func
+  OrderHistoryInterface__sinit = 1
+  OrderHistoryInterface__clinit = 0 : exit func
+  OrderHistoryInterface__clinit = 0
+end
+

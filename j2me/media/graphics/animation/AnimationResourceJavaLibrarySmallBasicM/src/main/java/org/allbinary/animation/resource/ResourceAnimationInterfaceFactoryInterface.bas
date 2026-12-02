@@ -1,0 +1,11 @@
+REM jpackage org.allbinary.animation.resource
+REM jinterface ResourceAnimationInterfaceFactoryInterface
+REM jabstract ResourceAnimationInterfaceFactoryInterface getBasicAnimationInterfaceFactoryInstance_1
+REM jglobal ResourceAnimationInterfaceFactoryInterface__sinit 0
+func ResourceAnimationInterfaceFactoryInterface__clinit()
+  if (ResourceAnimationInterfaceFactoryInterface__sinit <> 0) then ResourceAnimationInterfaceFactoryInterface__clinit = 0 : exit func
+  ResourceAnimationInterfaceFactoryInterface__sinit = 1
+  ResourceAnimationInterfaceFactoryInterface__clinit = 0 : exit func
+  ResourceAnimationInterfaceFactoryInterface__clinit = 0
+end
+

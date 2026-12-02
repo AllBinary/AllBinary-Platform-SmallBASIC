@@ -1,0 +1,22 @@
+REM jpackage org.allbinary.logic.system.security.licensing
+REM jinterface ThirdPartyInApplicationPurchaseInterface
+REM jabstract ThirdPartyInApplicationPurchaseInterface isPurchased_1
+REM jabstract ThirdPartyInApplicationPurchaseInterface onCreate_2
+REM jabstract ThirdPartyInApplicationPurchaseInterface onDestroy_0
+REM jabstract ThirdPartyInApplicationPurchaseInterface onStart_0
+REM jabstract ThirdPartyInApplicationPurchaseInterface onActivityResult_3
+REM jabstract ThirdPartyInApplicationPurchaseInterface onSaveInstanceState_1
+REM jabstract ThirdPartyInApplicationPurchaseInterface onStop_0
+REM jabstract ThirdPartyInApplicationPurchaseInterface requestPurchase_1
+REM jabstract ThirdPartyInApplicationPurchaseInterface requestReceipts_0
+REM jabstract ThirdPartyInApplicationPurchaseInterface add_1
+REM jabstract ThirdPartyInApplicationPurchaseInterface getUserName_0
+REM jabstract ThirdPartyInApplicationPurchaseInterface isEnabled_0
+REM jglobal ThirdPartyInApplicationPurchaseInterface__sinit 0
+func ThirdPartyInApplicationPurchaseInterface__clinit()
+  if (ThirdPartyInApplicationPurchaseInterface__sinit <> 0) then ThirdPartyInApplicationPurchaseInterface__clinit = 0 : exit func
+  ThirdPartyInApplicationPurchaseInterface__sinit = 1
+  ThirdPartyInApplicationPurchaseInterface__clinit = 0 : exit func
+  ThirdPartyInApplicationPurchaseInterface__clinit = 0
+end
+

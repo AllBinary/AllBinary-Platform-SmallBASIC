@@ -1,0 +1,11 @@
+REM jpackage org.allbinary.game.layer
+REM jinterface DemoLockedWithCostLayerInterfaceFactoryInterface extends CostLayerInterfaceFactoryInterface
+REM jabstract DemoLockedWithCostLayerInterfaceFactoryInterface isDemoLocked_0
+REM jglobal DemoLockedWithCostLayerInterfaceFactoryInterface__sinit 0
+func DemoLockedWithCostLayerInterfaceFactoryInterface__clinit()
+  if (DemoLockedWithCostLayerInterfaceFactoryInterface__sinit <> 0) then DemoLockedWithCostLayerInterfaceFactoryInterface__clinit = 0 : exit func
+  DemoLockedWithCostLayerInterfaceFactoryInterface__sinit = 1
+  DemoLockedWithCostLayerInterfaceFactoryInterface__clinit = 0 : exit func
+  DemoLockedWithCostLayerInterfaceFactoryInterface__clinit = 0
+end
+

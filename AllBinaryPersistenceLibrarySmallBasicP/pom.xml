@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPSmallBasic</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPSmallBasic</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibrarySmallBasicM</module>
+        <module>../allbinary_src/PermutationsJavaLibrarySmallBasicM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibrarySmallBasicM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibrarySmallBasicM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibrarySmallBasicM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibrarySmallBasicM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibrarySmallBasicM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibrarySmallBasicM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibrarySmallBasicM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibrarySmallBasicM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibrarySmallBasicM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibrarySmallBasicM</module>-->
+        <module>../j2me/PCResourceLibrarySmallBasicM</module>
+        <module>../j2me/ProgressJ2MEJavaLibrarySmallBasicM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibrarySmallBasicM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibrarySmallBasicM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibrarySmallBasicM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibrarySmallBasicM</module>
+        -->
+    </modules>
+
+</project>
+

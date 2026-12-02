@@ -1,0 +1,15 @@
+REM jpackage org.allbinary.game.layer
+REM jinterface RTSPlayerLayerInterface extends GameNotificationHudCompositeInterface BuildMenuCompositeInterface PlayerGameInputCompositeInterface DestroyedEventListenerInterface TickableInterface PathFindingLayerInterface
+REM jabstract RTSPlayerLayerInterface getCapital_0
+REM jabstract RTSPlayerLayerInterface getRTSFormInput_0
+REM jabstract RTSPlayerLayerInterface add_1
+REM jabstract RTSPlayerLayerInterface getPlayerOwnedRTSLayers_0
+REM jabstract RTSPlayerLayerInterface implmentsArtificialIntelligenceCompositeInterface_0
+REM jglobal RTSPlayerLayerInterface__sinit 0
+func RTSPlayerLayerInterface__clinit()
+  if (RTSPlayerLayerInterface__sinit <> 0) then RTSPlayerLayerInterface__clinit = 0 : exit func
+  RTSPlayerLayerInterface__sinit = 1
+  RTSPlayerLayerInterface__clinit = 0 : exit func
+  RTSPlayerLayerInterface__clinit = 0
+end
+

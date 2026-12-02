@@ -1,0 +1,22 @@
+REM jpackage org.allbinary.game.layer
+REM jinterface VehicleLayerInterface extends LayerInterface VehiclePropertiesCompositeInterface
+REM jabstract VehicleLayerInterface getGameKeyEventList_0
+REM jabstract VehicleLayerInterface getSpeedBasicDecimal_0
+REM jabstract VehicleLayerInterface isReadyForExplosion_0
+REM jabstract VehicleLayerInterface getRotationAnimationInterface_0
+REM jabstract VehicleLayerInterface setRotationAnimationInterface_1
+REM jabstract VehicleLayerInterface isDestroyed_0
+REM jabstract VehicleLayerInterface isFinish_0
+REM jabstract VehicleLayerInterface getFinalPosition_0
+REM jabstract VehicleLayerInterface handleFinish_0
+REM jabstract VehicleLayerInterface getGeographicMapCellPositionTracking_0
+REM jabstract VehicleLayerInterface getGeographicMapCellHistoryArray_0
+REM jabstract VehicleLayerInterface setGeographicMapCellHistoryArray_1
+REM jglobal VehicleLayerInterface__sinit 0
+func VehicleLayerInterface__clinit()
+  if (VehicleLayerInterface__sinit <> 0) then VehicleLayerInterface__clinit = 0 : exit func
+  VehicleLayerInterface__sinit = 1
+  VehicleLayerInterface__clinit = 0 : exit func
+  VehicleLayerInterface__clinit = 0
+end
+

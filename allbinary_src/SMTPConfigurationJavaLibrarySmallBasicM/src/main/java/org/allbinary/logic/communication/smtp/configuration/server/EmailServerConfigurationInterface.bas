@@ -1,0 +1,18 @@
+REM jpackage org.allbinary.logic.communication.smtp.configuration.server
+REM jinterface EmailServerConfigurationInterface
+REM jabstract EmailServerConfigurationInterface setSmtpServer_1
+REM jabstract EmailServerConfigurationInterface getSmtpServer_0
+REM jabstract EmailServerConfigurationInterface getAccountName_0
+REM jabstract EmailServerConfigurationInterface setAccountName_1
+REM jabstract EmailServerConfigurationInterface getPassword_0
+REM jabstract EmailServerConfigurationInterface setPassword_1
+REM jabstract EmailServerConfigurationInterface log_0
+REM jabstract EmailServerConfigurationInterface toString_0
+REM jglobal EmailServerConfigurationInterface__sinit 0
+func EmailServerConfigurationInterface__clinit()
+  if (EmailServerConfigurationInterface__sinit <> 0) then EmailServerConfigurationInterface__clinit = 0 : exit func
+  EmailServerConfigurationInterface__sinit = 1
+  EmailServerConfigurationInterface__clinit = 0 : exit func
+  EmailServerConfigurationInterface__clinit = 0
+end
+

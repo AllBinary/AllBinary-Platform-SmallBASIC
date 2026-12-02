@@ -1,0 +1,95 @@
+REM jpackage org.allbinary.logic.system.security.licensing
+REM jclass MobileClientInformation extends AbeClientInformation
+REM jglobal MobileClientInformation__sinit 0
+REM jglobal MobileClientInformation__sv_DESC 0
+func MobileClientInformation__sget_DESC()
+  jv = MobileClientInformation__clinit()
+  MobileClientInformation__sget_DESC = MobileClientInformation__sv_DESC : exit func
+  MobileClientInformation__sget_DESC = 0
+end
+func MobileClientInformation__sset_DESC(v)
+  jv = MobileClientInformation__clinit()
+  MobileClientInformation__sv_DESC = v
+  MobileClientInformation__sset_DESC = v : exit func
+  MobileClientInformation__sset_DESC = 0
+end
+REM jglobal MobileClientInformation__sv_ANDROID_DESC 0
+func MobileClientInformation__sget_ANDROID_DESC()
+  jv = MobileClientInformation__clinit()
+  MobileClientInformation__sget_ANDROID_DESC = MobileClientInformation__sv_ANDROID_DESC : exit func
+  MobileClientInformation__sget_ANDROID_DESC = 0
+end
+func MobileClientInformation__sset_ANDROID_DESC(v)
+  jv = MobileClientInformation__clinit()
+  MobileClientInformation__sv_ANDROID_DESC = v
+  MobileClientInformation__sset_ANDROID_DESC = v : exit func
+  MobileClientInformation__sset_ANDROID_DESC = 0
+end
+func MobileClientInformation__clinit()
+  if (MobileClientInformation__sinit <> 0) then MobileClientInformation__clinit = 0 : exit func
+  MobileClientInformation__sinit = 1
+  jv = AbeClientInformation__clinit()
+  MobileClientInformation__sv_DESC = jr_str(jls_87d17f4624a514e8)
+  MobileClientInformation__sv_ANDROID_DESC = jr_concat(jr_str(jls_e84e30b9390cdb64), MobileClientInformation__sget_DESC())
+  MobileClientInformation__clinit = 0 : exit func
+  MobileClientInformation__clinit = 0
+end
+func MobileClientInformation__initFields(this)
+  MobileClientInformation__initFields = 0 : exit func
+  MobileClientInformation__initFields = 0
+end
+func MobileClientInformation__init_4(this, p_name, p_version, p_specialName, p_shortName)
+  local l_name, l_version, l_specialName, l_shortName, l_string, l_number, l_commonStrings
+  l_name = p_name
+  l_version = p_version
+  l_specialName = p_specialName
+  l_shortName = p_shortName
+  jv = AbeClientInformation__init_4(this, l_name, l_version, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_specialName), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_get_0(PartnerIdentifierFileUtil__s_getInstance_0()))), l_shortName)
+  if (jexc <> 0) then MobileClientInformation__init_4 = 0 : exit func
+  jv = MobileClientInformation__initFields(this)
+  l_string = jm_getSpecialName_0(this)
+  if (jexc <> 0) then MobileClientInformation__init_4 = 0 : exit func
+  l_number = jm_substring_1__hI(l_string, ((((jm_length_0(l_string) - 1) band 4294967295) xor 2147483648) - (2147483648 bor 0)))
+  if (jexc <> 0) then MobileClientInformation__init_4 = 0 : exit func
+  if ((Integer__s_getInteger_1__hS(l_number) = 0) <> 0) then
+    jv = jm_setHardSale_1__hZ(this, 0)
+    if (jexc <> 0) then MobileClientInformation__init_4 = 0 : exit func
+  endif
+  l_commonStrings = CommonStrings__s_getInstance_0()
+  if (jexc <> 0) then MobileClientInformation__init_4 = 0 : exit func
+  if (jm_isHardSale_0(this) <> 0) then
+    jv = jm_putF_3__hSOS(MobileClientInformation__uget_logUtil(this), jr_str(jls_a30809cafe04ea79), this, jgetf_CONSTRUCTOR(l_commonStrings))
+    if (jexc <> 0) then MobileClientInformation__init_4 = 0 : exit func
+  else
+    jv = jm_putF_3__hSOS(MobileClientInformation__uget_logUtil(this), jr_str(jls_0e96ce69ec2497d4), this, jgetf_CONSTRUCTOR(l_commonStrings))
+    if (jexc <> 0) then MobileClientInformation__init_4 = 0 : exit func
+  endif
+  MobileClientInformation__init_4 = 0 : exit func
+  MobileClientInformation__init_4 = 0
+end
+func MobileClientInformation__new_4(p_name, p_version, p_specialName, p_shortName)
+  local this
+  jv = MobileClientInformation__clinit()
+  this = jnew(jcid_MobileClientInformation, jsize_MobileClientInformation)
+  jv = MobileClientInformation__init_4(this, p_name, p_version, p_specialName, p_shortName)
+  if (jexc <> 0) then MobileClientInformation__new_4 = 0 : exit func
+  MobileClientInformation__new_4 = this : exit func
+  MobileClientInformation__new_4 = 0
+end
+func MobileClientInformation__m_toHashtable_0(this)
+  local l_hashtable, l_registrationConfiguration
+  l_hashtable = AbeClientInformation__m_toHashtable_0(this)
+  if (jexc <> 0) then MobileClientInformation__m_toHashtable_0 = 0 : exit func
+  l_registrationConfiguration = RegistrationConfiguration__s_getInstance_0()
+  if (jexc <> 0) then MobileClientInformation__m_toHashtable_0 = 0 : exit func
+  jv = jm_put_2__hSS(l_hashtable, jgetf_NAME(l_registrationConfiguration), jm_getRegistrationCode_0(l_registrationConfiguration))
+  if (jexc <> 0) then MobileClientInformation__m_toHashtable_0 = 0 : exit func
+  MobileClientInformation__m_toHashtable_0 = l_hashtable : exit func
+  MobileClientInformation__m_toHashtable_0 = 0 : exit func
+  MobileClientInformation__m_toHashtable_0 = 0
+end
+REM jstr jls_0e96ce69ec2497d4 "Don't Use Hard Coded Selling"
+REM jstr jls_87d17f4624a514e8 "Mobile"
+REM jstr jls_a30809cafe04ea79 "Use Hard Coded Selling"
+REM jstr jls_e84e30b9390cdb64 "Android"
+

@@ -1,0 +1,28 @@
+REM jpackage org.allbinary.business.init.db
+REM jinterface DatabaseConnectionInfoInterface
+REM jabstract DatabaseConnectionInfoInterface getUrl_0
+REM jabstract DatabaseConnectionInfoInterface getJdbcDriver_0
+REM jabstract DatabaseConnectionInfoInterface getName_0
+REM jabstract DatabaseConnectionInfoInterface getUserName_0
+REM jabstract DatabaseConnectionInfoInterface getPassword_0
+REM jabstract DatabaseConnectionInfoInterface getHost_0
+REM jabstract DatabaseConnectionInfoInterface getSchema_0
+REM jabstract DatabaseConnectionInfoInterface getServer_0
+REM jabstract DatabaseConnectionInfoInterface getPort_0
+REM jabstract DatabaseConnectionInfoInterface setJdbcDriver_1
+REM jabstract DatabaseConnectionInfoInterface setName_1
+REM jabstract DatabaseConnectionInfoInterface setUserName_1
+REM jabstract DatabaseConnectionInfoInterface setPassword_1
+REM jabstract DatabaseConnectionInfoInterface setSchema_1
+REM jabstract DatabaseConnectionInfoInterface setServer_1
+REM jabstract DatabaseConnectionInfoInterface setPort_1
+REM jabstract DatabaseConnectionInfoInterface getUserNameKey_0
+REM jabstract DatabaseConnectionInfoInterface getPasswordKey_0
+REM jglobal DatabaseConnectionInfoInterface__sinit 0
+func DatabaseConnectionInfoInterface__clinit()
+  if (DatabaseConnectionInfoInterface__sinit <> 0) then DatabaseConnectionInfoInterface__clinit = 0 : exit func
+  DatabaseConnectionInfoInterface__sinit = 1
+  DatabaseConnectionInfoInterface__clinit = 0 : exit func
+  DatabaseConnectionInfoInterface__clinit = 0
+end
+

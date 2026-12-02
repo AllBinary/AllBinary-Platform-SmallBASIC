@@ -1,0 +1,13 @@
+REM jpackage org.allbinary.logic.communication.smtp.configuration.user.event
+REM jinterface UserEmailEventsConfigurationInterface
+REM jabstract UserEmailEventsConfigurationInterface getEventConfigurationHashMap_0
+REM jabstract UserEmailEventsConfigurationInterface addUserEmailEventConfiguration_1
+REM jabstract UserEmailEventsConfigurationInterface getEventListener_3
+REM jglobal UserEmailEventsConfigurationInterface__sinit 0
+func UserEmailEventsConfigurationInterface__clinit()
+  if (UserEmailEventsConfigurationInterface__sinit <> 0) then UserEmailEventsConfigurationInterface__clinit = 0 : exit func
+  UserEmailEventsConfigurationInterface__sinit = 1
+  UserEmailEventsConfigurationInterface__clinit = 0 : exit func
+  UserEmailEventsConfigurationInterface__clinit = 0
+end
+

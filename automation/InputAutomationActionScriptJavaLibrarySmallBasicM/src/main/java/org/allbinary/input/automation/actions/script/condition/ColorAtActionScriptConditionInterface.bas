@@ -1,0 +1,15 @@
+REM jpackage org.allbinary.input.automation.actions.script.condition
+REM jinterface ColorAtActionScriptConditionInterface
+REM jabstract ColorAtActionScriptConditionInterface getPoint_0
+REM jabstract ColorAtActionScriptConditionInterface setPoint_1
+REM jabstract ColorAtActionScriptConditionInterface getColorRangeInterface_0
+REM jabstract ColorAtActionScriptConditionInterface setColorRangeInterface_1
+REM jabstract ColorAtActionScriptConditionInterface log_0
+REM jglobal ColorAtActionScriptConditionInterface__sinit 0
+func ColorAtActionScriptConditionInterface__clinit()
+  if (ColorAtActionScriptConditionInterface__sinit <> 0) then ColorAtActionScriptConditionInterface__clinit = 0 : exit func
+  ColorAtActionScriptConditionInterface__sinit = 1
+  ColorAtActionScriptConditionInterface__clinit = 0 : exit func
+  ColorAtActionScriptConditionInterface__clinit = 0
+end
+

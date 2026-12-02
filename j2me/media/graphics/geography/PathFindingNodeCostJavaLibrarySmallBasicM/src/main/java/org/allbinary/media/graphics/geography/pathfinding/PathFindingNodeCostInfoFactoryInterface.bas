@@ -1,0 +1,13 @@
+REM jpackage org.allbinary.media.graphics.geography.pathfinding
+REM jinterface PathFindingNodeCostInfoFactoryInterface extends PathFindingNodeCostInfoFactoryBaseInterface
+REM jabstract PathFindingNodeCostInfoFactoryInterface getInstance_4
+REM jabstract PathFindingNodeCostInfoFactoryInterface getInstance_2
+REM jabstract PathFindingNodeCostInfoFactoryInterface getTotalCost_2
+REM jglobal PathFindingNodeCostInfoFactoryInterface__sinit 0
+func PathFindingNodeCostInfoFactoryInterface__clinit()
+  if (PathFindingNodeCostInfoFactoryInterface__sinit <> 0) then PathFindingNodeCostInfoFactoryInterface__clinit = 0 : exit func
+  PathFindingNodeCostInfoFactoryInterface__sinit = 1
+  PathFindingNodeCostInfoFactoryInterface__clinit = 0 : exit func
+  PathFindingNodeCostInfoFactoryInterface__clinit = 0
+end
+

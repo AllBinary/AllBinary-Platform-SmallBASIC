@@ -1,0 +1,11 @@
+REM jpackage org.allbinary.media.graphics.geography.map
+REM jinterface GeographicMapCellPositionTrackingCompositeInterface
+REM jabstract GeographicMapCellPositionTrackingCompositeInterface getGeographicMapCellPositionTracking_0
+REM jglobal GeographicMapCellPositionTrackingCompositeInterface__sinit 0
+func GeographicMapCellPositionTrackingCompositeInterface__clinit()
+  if (GeographicMapCellPositionTrackingCompositeInterface__sinit <> 0) then GeographicMapCellPositionTrackingCompositeInterface__clinit = 0 : exit func
+  GeographicMapCellPositionTrackingCompositeInterface__sinit = 1
+  GeographicMapCellPositionTrackingCompositeInterface__clinit = 0 : exit func
+  GeographicMapCellPositionTrackingCompositeInterface__clinit = 0
+end
+

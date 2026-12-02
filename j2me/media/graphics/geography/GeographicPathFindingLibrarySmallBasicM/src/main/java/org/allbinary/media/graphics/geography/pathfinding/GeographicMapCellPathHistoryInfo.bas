@@ -1,0 +1,101 @@
+REM jpackage org.allbinary.media.graphics.geography.pathfinding
+REM jclass GeographicMapCellPathHistoryInfo extends Object
+REM jfield GeographicMapCellPathHistoryInfo previousGeographicMapCellPosition previousOnPathGeographicMapCellPosition nextUnvisitedOnPathGeographicMapCellPosition nextOnPathGeographicMapCellPosition nextChosenOnPathGeographicMapCellPosition
+REM jglobal GeographicMapCellPathHistoryInfo__sinit 0
+func GeographicMapCellPathHistoryInfo__clinit()
+  if (GeographicMapCellPathHistoryInfo__sinit <> 0) then GeographicMapCellPathHistoryInfo__clinit = 0 : exit func
+  GeographicMapCellPathHistoryInfo__sinit = 1
+  jv = Object__clinit()
+  GeographicMapCellPathHistoryInfo__clinit = 0 : exit func
+  GeographicMapCellPathHistoryInfo__clinit = 0
+end
+func GeographicMapCellPathHistoryInfo__initFields(this)
+  jv = GeographicMapCellPathHistoryInfo__uset_previousGeographicMapCellPosition(this, SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())
+  if (jexc <> 0) then GeographicMapCellPathHistoryInfo__initFields = 0 : exit func
+  jv = GeographicMapCellPathHistoryInfo__uset_previousOnPathGeographicMapCellPosition(this, SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())
+  if (jexc <> 0) then GeographicMapCellPathHistoryInfo__initFields = 0 : exit func
+  jv = GeographicMapCellPathHistoryInfo__uset_nextUnvisitedOnPathGeographicMapCellPosition(this, SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())
+  if (jexc <> 0) then GeographicMapCellPathHistoryInfo__initFields = 0 : exit func
+  jv = GeographicMapCellPathHistoryInfo__uset_nextOnPathGeographicMapCellPosition(this, SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())
+  if (jexc <> 0) then GeographicMapCellPathHistoryInfo__initFields = 0 : exit func
+  jv = GeographicMapCellPathHistoryInfo__uset_nextChosenOnPathGeographicMapCellPosition(this, SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())
+  if (jexc <> 0) then GeographicMapCellPathHistoryInfo__initFields = 0 : exit func
+  GeographicMapCellPathHistoryInfo__initFields = 0 : exit func
+  GeographicMapCellPathHistoryInfo__initFields = 0
+end
+func GeographicMapCellPathHistoryInfo__init_0(this)
+  jv = Object__init_0(this)
+  if (jexc <> 0) then GeographicMapCellPathHistoryInfo__init_0 = 0 : exit func
+  GeographicMapCellPathHistoryInfo__init_0 = GeographicMapCellPathHistoryInfo__initFields(this) : exit func
+  GeographicMapCellPathHistoryInfo__init_0 = 0
+end
+func GeographicMapCellPathHistoryInfo__new_0()
+  local this
+  jv = GeographicMapCellPathHistoryInfo__clinit()
+  this = jnew(jcid_GeographicMapCellPathHistoryInfo, jsize_GeographicMapCellPathHistoryInfo)
+  jv = GeographicMapCellPathHistoryInfo__init_0(this)
+  if (jexc <> 0) then GeographicMapCellPathHistoryInfo__new_0 = 0 : exit func
+  GeographicMapCellPathHistoryInfo__new_0 = this : exit func
+  GeographicMapCellPathHistoryInfo__new_0 = 0
+end
+func GeographicMapCellPathHistoryInfo__m_getPreviousGeographicMapCellPosition_0(this)
+  GeographicMapCellPathHistoryInfo__m_getPreviousGeographicMapCellPosition_0 = GeographicMapCellPathHistoryInfo__uget_previousGeographicMapCellPosition(this) : exit func
+  GeographicMapCellPathHistoryInfo__m_getPreviousGeographicMapCellPosition_0 = 0 : exit func
+  GeographicMapCellPathHistoryInfo__m_getPreviousGeographicMapCellPosition_0 = 0
+end
+func GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO(this, p_previousGeographicMapCellPosition)
+  local l_previousGeographicMapCellPosition
+  l_previousGeographicMapCellPosition = p_previousGeographicMapCellPosition
+  jv = GeographicMapCellPathHistoryInfo__uset_previousGeographicMapCellPosition(this, l_previousGeographicMapCellPosition)
+  GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO = 0 : exit func
+  GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO = 0
+end
+func GeographicMapCellPathHistoryInfo__m_getPreviousOnPathGeographicMapCellPosition_0(this)
+  GeographicMapCellPathHistoryInfo__m_getPreviousOnPathGeographicMapCellPosition_0 = GeographicMapCellPathHistoryInfo__uget_previousOnPathGeographicMapCellPosition(this) : exit func
+  GeographicMapCellPathHistoryInfo__m_getPreviousOnPathGeographicMapCellPosition_0 = 0 : exit func
+  GeographicMapCellPathHistoryInfo__m_getPreviousOnPathGeographicMapCellPosition_0 = 0
+end
+func GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO(this, p_previousOnPathGeographicMapCellPosition)
+  local l_previousOnPathGeographicMapCellPosition
+  l_previousOnPathGeographicMapCellPosition = p_previousOnPathGeographicMapCellPosition
+  jv = GeographicMapCellPathHistoryInfo__uset_previousOnPathGeographicMapCellPosition(this, l_previousOnPathGeographicMapCellPosition)
+  GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO = 0 : exit func
+  GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO = 0
+end
+func GeographicMapCellPathHistoryInfo__m_getNextUnvisitedOnPathGeographicMapCellPosition_0(this)
+  GeographicMapCellPathHistoryInfo__m_getNextUnvisitedOnPathGeographicMapCellPosition_0 = GeographicMapCellPathHistoryInfo__uget_nextUnvisitedOnPathGeographicMapCellPosition(this) : exit func
+  GeographicMapCellPathHistoryInfo__m_getNextUnvisitedOnPathGeographicMapCellPosition_0 = 0 : exit func
+  GeographicMapCellPathHistoryInfo__m_getNextUnvisitedOnPathGeographicMapCellPosition_0 = 0
+end
+func GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO(this, p_nextUnvisitedOnPathGeographicMapCellPosition)
+  local l_nextUnvisitedOnPathGeographicMapCellPosition
+  l_nextUnvisitedOnPathGeographicMapCellPosition = p_nextUnvisitedOnPathGeographicMapCellPosition
+  jv = GeographicMapCellPathHistoryInfo__uset_nextUnvisitedOnPathGeographicMapCellPosition(this, l_nextUnvisitedOnPathGeographicMapCellPosition)
+  GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO = 0 : exit func
+  GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO = 0
+end
+func GeographicMapCellPathHistoryInfo__m_getNextOnPathGeographicMapCellPosition_0(this)
+  GeographicMapCellPathHistoryInfo__m_getNextOnPathGeographicMapCellPosition_0 = GeographicMapCellPathHistoryInfo__uget_nextOnPathGeographicMapCellPosition(this) : exit func
+  GeographicMapCellPathHistoryInfo__m_getNextOnPathGeographicMapCellPosition_0 = 0 : exit func
+  GeographicMapCellPathHistoryInfo__m_getNextOnPathGeographicMapCellPosition_0 = 0
+end
+func GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO(this, p_nextOnPathGeographicMapCellPosition)
+  local l_nextOnPathGeographicMapCellPosition
+  l_nextOnPathGeographicMapCellPosition = p_nextOnPathGeographicMapCellPosition
+  jv = GeographicMapCellPathHistoryInfo__uset_nextOnPathGeographicMapCellPosition(this, l_nextOnPathGeographicMapCellPosition)
+  GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO = 0 : exit func
+  GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO = 0
+end
+func GeographicMapCellPathHistoryInfo__m_getNextChosenOnPathGeographicMapCellPosition_0(this)
+  GeographicMapCellPathHistoryInfo__m_getNextChosenOnPathGeographicMapCellPosition_0 = GeographicMapCellPathHistoryInfo__uget_nextChosenOnPathGeographicMapCellPosition(this) : exit func
+  GeographicMapCellPathHistoryInfo__m_getNextChosenOnPathGeographicMapCellPosition_0 = 0 : exit func
+  GeographicMapCellPathHistoryInfo__m_getNextChosenOnPathGeographicMapCellPosition_0 = 0
+end
+func GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO(this, p_nextChosenOnPathGeographicMapCellPosition)
+  local l_nextChosenOnPathGeographicMapCellPosition
+  l_nextChosenOnPathGeographicMapCellPosition = p_nextChosenOnPathGeographicMapCellPosition
+  jv = GeographicMapCellPathHistoryInfo__uset_nextChosenOnPathGeographicMapCellPosition(this, l_nextChosenOnPathGeographicMapCellPosition)
+  GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO = 0 : exit func
+  GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO = 0
+end
+

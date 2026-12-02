@@ -1,0 +1,11 @@
+REM jpackage org.allbinary.game.input
+REM jinterface CompleteMotionGestureInputEventListenerInterface extends EventListenerInterface
+REM jabstract CompleteMotionGestureInputEventListenerInterface onCompleteMotionGestureInputEvent_1
+REM jglobal CompleteMotionGestureInputEventListenerInterface__sinit 0
+func CompleteMotionGestureInputEventListenerInterface__clinit()
+  if (CompleteMotionGestureInputEventListenerInterface__sinit <> 0) then CompleteMotionGestureInputEventListenerInterface__clinit = 0 : exit func
+  CompleteMotionGestureInputEventListenerInterface__sinit = 1
+  CompleteMotionGestureInputEventListenerInterface__clinit = 0 : exit func
+  CompleteMotionGestureInputEventListenerInterface__clinit = 0
+end
+

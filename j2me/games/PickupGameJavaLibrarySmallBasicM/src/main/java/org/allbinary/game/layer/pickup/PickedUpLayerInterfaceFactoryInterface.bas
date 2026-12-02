@@ -1,0 +1,13 @@
+REM jpackage org.allbinary.game.layer.pickup
+REM jinterface PickedUpLayerInterfaceFactoryInterface
+REM jabstract PickedUpLayerInterfaceFactoryInterface getPickedUpLayerType_0
+REM jabstract PickedUpLayerInterfaceFactoryInterface getIconLayer_0
+REM jabstract PickedUpLayerInterfaceFactoryInterface getAnimationInterface_0
+REM jglobal PickedUpLayerInterfaceFactoryInterface__sinit 0
+func PickedUpLayerInterfaceFactoryInterface__clinit()
+  if (PickedUpLayerInterfaceFactoryInterface__sinit <> 0) then PickedUpLayerInterfaceFactoryInterface__clinit = 0 : exit func
+  PickedUpLayerInterfaceFactoryInterface__sinit = 1
+  PickedUpLayerInterfaceFactoryInterface__clinit = 0 : exit func
+  PickedUpLayerInterfaceFactoryInterface__clinit = 0
+end
+

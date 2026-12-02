@@ -1,0 +1,13 @@
+REM jpackage org.allbinary.input.automation.actions.script.condition
+REM jinterface ProfileActionScriptConditionInterface extends ProfileActionScriptNodeInterface CustomTreeNodeInterface ProfileActionScriptItemInterface
+REM jabstract ProfileActionScriptConditionInterface addProcessor_1
+REM jabstract ProfileActionScriptConditionInterface removeProcessor_1
+REM jabstract ProfileActionScriptConditionInterface shouldProcess_1
+REM jglobal ProfileActionScriptConditionInterface__sinit 0
+func ProfileActionScriptConditionInterface__clinit()
+  if (ProfileActionScriptConditionInterface__sinit <> 0) then ProfileActionScriptConditionInterface__clinit = 0 : exit func
+  ProfileActionScriptConditionInterface__sinit = 1
+  ProfileActionScriptConditionInterface__clinit = 0 : exit func
+  ProfileActionScriptConditionInterface__clinit = 0
+end
+

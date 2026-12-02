@@ -1,0 +1,12 @@
+REM jpackage org.allbinary.game.resource
+REM jinterface ResourceRelativeRelationshipFactoryInterface extends GameFeatureControlledInterface
+REM jabstract ResourceRelativeRelationshipFactoryInterface getResourceRelativeRelationshipList_1
+REM jabstract ResourceRelativeRelationshipFactoryInterface addResourceRelativeRelationship_2
+REM jglobal ResourceRelativeRelationshipFactoryInterface__sinit 0
+func ResourceRelativeRelationshipFactoryInterface__clinit()
+  if (ResourceRelativeRelationshipFactoryInterface__sinit <> 0) then ResourceRelativeRelationshipFactoryInterface__clinit = 0 : exit func
+  ResourceRelativeRelationshipFactoryInterface__sinit = 1
+  ResourceRelativeRelationshipFactoryInterface__clinit = 0 : exit func
+  ResourceRelativeRelationshipFactoryInterface__clinit = 0
+end
+

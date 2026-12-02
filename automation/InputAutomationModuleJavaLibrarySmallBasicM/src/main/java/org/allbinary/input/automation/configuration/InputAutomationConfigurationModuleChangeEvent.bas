@@ -1,0 +1,48 @@
+REM jpackage org.allbinary.input.automation.configuration
+REM jclass InputAutomationConfigurationModuleChangeEvent extends Object
+REM jfield InputAutomationConfigurationModuleChangeEvent inputAutomationModuleConfiguration
+REM jglobal InputAutomationConfigurationModuleChangeEvent__sinit 0
+func InputAutomationConfigurationModuleChangeEvent__clinit()
+  if (InputAutomationConfigurationModuleChangeEvent__sinit <> 0) then InputAutomationConfigurationModuleChangeEvent__clinit = 0 : exit func
+  InputAutomationConfigurationModuleChangeEvent__sinit = 1
+  jv = Object__clinit()
+  InputAutomationConfigurationModuleChangeEvent__clinit = 0 : exit func
+  InputAutomationConfigurationModuleChangeEvent__clinit = 0
+end
+func InputAutomationConfigurationModuleChangeEvent__initFields(this)
+  InputAutomationConfigurationModuleChangeEvent__initFields = 0 : exit func
+  InputAutomationConfigurationModuleChangeEvent__initFields = 0
+end
+func InputAutomationConfigurationModuleChangeEvent__init_1(this, p_inputAutomationModuleConfiguration)
+  local l_inputAutomationModuleConfiguration
+  l_inputAutomationModuleConfiguration = p_inputAutomationModuleConfiguration
+  jv = Object__init_0(this)
+  if (jexc <> 0) then InputAutomationConfigurationModuleChangeEvent__init_1 = 0 : exit func
+  jv = InputAutomationConfigurationModuleChangeEvent__initFields(this)
+  jv = jm_setInputAutomationModuleConfiguration_1__hO(this, l_inputAutomationModuleConfiguration)
+  if (jexc <> 0) then InputAutomationConfigurationModuleChangeEvent__init_1 = 0 : exit func
+  InputAutomationConfigurationModuleChangeEvent__init_1 = 0 : exit func
+  InputAutomationConfigurationModuleChangeEvent__init_1 = 0
+end
+func InputAutomationConfigurationModuleChangeEvent__new_1(p_inputAutomationModuleConfiguration)
+  local this
+  jv = InputAutomationConfigurationModuleChangeEvent__clinit()
+  this = jnew(jcid_InputAutomationConfigurationModuleChangeEvent, jsize_InputAutomationConfigurationModuleChangeEvent)
+  jv = InputAutomationConfigurationModuleChangeEvent__init_1(this, p_inputAutomationModuleConfiguration)
+  if (jexc <> 0) then InputAutomationConfigurationModuleChangeEvent__new_1 = 0 : exit func
+  InputAutomationConfigurationModuleChangeEvent__new_1 = this : exit func
+  InputAutomationConfigurationModuleChangeEvent__new_1 = 0
+end
+func InputAutomationConfigurationModuleChangeEvent__m_getInputAutomationModuleConfiguration_0(this)
+  InputAutomationConfigurationModuleChangeEvent__m_getInputAutomationModuleConfiguration_0 = InputAutomationConfigurationModuleChangeEvent__uget_inputAutomationModuleConfiguration(this) : exit func
+  InputAutomationConfigurationModuleChangeEvent__m_getInputAutomationModuleConfiguration_0 = 0 : exit func
+  InputAutomationConfigurationModuleChangeEvent__m_getInputAutomationModuleConfiguration_0 = 0
+end
+func InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO(this, p_inputAutomationModuleConfiguration)
+  local l_inputAutomationModuleConfiguration
+  l_inputAutomationModuleConfiguration = p_inputAutomationModuleConfiguration
+  jv = InputAutomationConfigurationModuleChangeEvent__uset_inputAutomationModuleConfiguration(this, l_inputAutomationModuleConfiguration)
+  InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO = 0 : exit func
+  InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO = 0
+end
+

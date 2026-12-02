@@ -1,0 +1,12 @@
+REM jpackage bundle.input.automation.module.configuration
+REM jinterface InputAutomationConfigurationModuleChangeListener
+REM jabstract InputAutomationConfigurationModuleChangeListener onAdd_1
+REM jabstract InputAutomationConfigurationModuleChangeListener onRemove_1
+REM jglobal InputAutomationConfigurationModuleChangeListener__sinit 0
+func InputAutomationConfigurationModuleChangeListener__clinit()
+  if (InputAutomationConfigurationModuleChangeListener__sinit <> 0) then InputAutomationConfigurationModuleChangeListener__clinit = 0 : exit func
+  InputAutomationConfigurationModuleChangeListener__sinit = 1
+  InputAutomationConfigurationModuleChangeListener__clinit = 0 : exit func
+  InputAutomationConfigurationModuleChangeListener__clinit = 0
+end
+

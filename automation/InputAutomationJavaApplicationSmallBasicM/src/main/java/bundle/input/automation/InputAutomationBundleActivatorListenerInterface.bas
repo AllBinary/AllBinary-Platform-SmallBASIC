@@ -1,0 +1,12 @@
+REM jpackage bundle.input.automation
+REM jinterface InputAutomationBundleActivatorListenerInterface
+REM jabstract InputAutomationBundleActivatorListenerInterface registerAsService_0
+REM jabstract InputAutomationBundleActivatorListenerInterface useServices_0
+REM jglobal InputAutomationBundleActivatorListenerInterface__sinit 0
+func InputAutomationBundleActivatorListenerInterface__clinit()
+  if (InputAutomationBundleActivatorListenerInterface__sinit <> 0) then InputAutomationBundleActivatorListenerInterface__clinit = 0 : exit func
+  InputAutomationBundleActivatorListenerInterface__sinit = 1
+  InputAutomationBundleActivatorListenerInterface__clinit = 0 : exit func
+  InputAutomationBundleActivatorListenerInterface__clinit = 0
+end
+

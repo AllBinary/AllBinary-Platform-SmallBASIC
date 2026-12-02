@@ -1,0 +1,22 @@
+REM jpackage org.allbinary.game.physics.velocity
+REM jinterface BasicVelocityInterface
+REM jabstract BasicVelocityInterface getVelocityXBasicDecimalP_0
+REM jabstract BasicVelocityInterface getVelocityYBasicDecimalP_0
+REM jabstract BasicVelocityInterface zero_0
+REM jabstract BasicVelocityInterface setVelocityWithBigDecimalAndDirection_3
+REM jabstract BasicVelocityInterface addVelocityWithBigDecimalAndDirection_3
+REM jabstract BasicVelocityInterface setVelocityWithDirection_3
+REM jabstract BasicVelocityInterface addVelocityWithDirection_3
+REM jabstract BasicVelocityInterface setVelocityWithBigDecimal_3
+REM jabstract BasicVelocityInterface addVelocityWithBigDecimal_3
+REM jabstract BasicVelocityInterface setVelocity_3
+REM jabstract BasicVelocityInterface addVelocity_3
+REM jabstract BasicVelocityInterface addVelocityi_3
+REM jglobal BasicVelocityInterface__sinit 0
+func BasicVelocityInterface__clinit()
+  if (BasicVelocityInterface__sinit <> 0) then BasicVelocityInterface__clinit = 0 : exit func
+  BasicVelocityInterface__sinit = 1
+  BasicVelocityInterface__clinit = 0 : exit func
+  BasicVelocityInterface__clinit = 0
+end
+

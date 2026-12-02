@@ -1,0 +1,11 @@
+REM jpackage org.allbinary.media.graphics.geography.map
+REM jinterface GeographicMapCellPositionFactoryInitVisitorInterface
+REM jabstract GeographicMapCellPositionFactoryInitVisitorInterface visit_2
+REM jglobal GeographicMapCellPositionFactoryInitVisitorInterface__sinit 0
+func GeographicMapCellPositionFactoryInitVisitorInterface__clinit()
+  if (GeographicMapCellPositionFactoryInitVisitorInterface__sinit <> 0) then GeographicMapCellPositionFactoryInitVisitorInterface__clinit = 0 : exit func
+  GeographicMapCellPositionFactoryInitVisitorInterface__sinit = 1
+  GeographicMapCellPositionFactoryInitVisitorInterface__clinit = 0 : exit func
+  GeographicMapCellPositionFactoryInitVisitorInterface__clinit = 0
+end
+

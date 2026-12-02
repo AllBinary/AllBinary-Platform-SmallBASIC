@@ -1,0 +1,17 @@
+REM jpackage org.allbinary.business.user.commerce.money.payment.gateway.transaction
+REM jinterface PaymentTransactionInterfaceFactoryInterface
+REM jabstract PaymentTransactionInterfaceFactoryInterface getInstance_1
+REM jabstract PaymentTransactionInterfaceFactoryInterface getSaleTransaction_1
+REM jabstract PaymentTransactionInterfaceFactoryInterface getCreditTransaction_1
+REM jabstract PaymentTransactionInterfaceFactoryInterface getAuthorizationTransaction_1
+REM jabstract PaymentTransactionInterfaceFactoryInterface getCaptureDelayedTransaction_1
+REM jabstract PaymentTransactionInterfaceFactoryInterface getVoidTransaction_1
+REM jabstract PaymentTransactionInterfaceFactoryInterface getInquiryTransaction_1
+REM jglobal PaymentTransactionInterfaceFactoryInterface__sinit 0
+func PaymentTransactionInterfaceFactoryInterface__clinit()
+  if (PaymentTransactionInterfaceFactoryInterface__sinit <> 0) then PaymentTransactionInterfaceFactoryInterface__clinit = 0 : exit func
+  PaymentTransactionInterfaceFactoryInterface__sinit = 1
+  PaymentTransactionInterfaceFactoryInterface__clinit = 0 : exit func
+  PaymentTransactionInterfaceFactoryInterface__clinit = 0
+end
+

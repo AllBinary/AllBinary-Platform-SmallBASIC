@@ -1,0 +1,18 @@
+REM jpackage org.allbinary.game.layer
+REM jinterface PathFindingLayerInterface extends WaypointLayerInterface GameKeyEventSourceInterface GroupInterfaceCompositeInterface DestroyableInterface
+REM jabstract PathFindingLayerInterface getEndGeographicMapCellPositionList_0
+REM jabstract PathFindingLayerInterface shouldHandleStartSameAsEnd_0
+REM jabstract PathFindingLayerInterface getGeographicMapCellPositionArea_0
+REM jabstract PathFindingLayerInterface getHudPaintable_0
+REM jabstract PathFindingLayerInterface handleCost_1
+REM jabstract PathFindingLayerInterface getParentLayer_0
+REM jabstract PathFindingLayerInterface getRTSLayer2LogHelper_0
+REM jabstract PathFindingLayerInterface setTarget_1
+REM jglobal PathFindingLayerInterface__sinit 0
+func PathFindingLayerInterface__clinit()
+  if (PathFindingLayerInterface__sinit <> 0) then PathFindingLayerInterface__clinit = 0 : exit func
+  PathFindingLayerInterface__sinit = 1
+  PathFindingLayerInterface__clinit = 0 : exit func
+  PathFindingLayerInterface__clinit = 0
+end
+

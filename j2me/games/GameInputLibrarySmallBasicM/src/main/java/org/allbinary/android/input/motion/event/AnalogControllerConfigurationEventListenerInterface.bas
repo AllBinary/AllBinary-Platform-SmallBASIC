@@ -1,0 +1,11 @@
+REM jpackage org.allbinary.android.input.motion.event
+REM jinterface AnalogControllerConfigurationEventListenerInterface extends EventListenerInterface
+REM jabstract AnalogControllerConfigurationEventListenerInterface onAnalogControllerConfigurationEvent_1
+REM jglobal AnalogControllerConfigurationEventListenerInterface__sinit 0
+func AnalogControllerConfigurationEventListenerInterface__clinit()
+  if (AnalogControllerConfigurationEventListenerInterface__sinit <> 0) then AnalogControllerConfigurationEventListenerInterface__clinit = 0 : exit func
+  AnalogControllerConfigurationEventListenerInterface__sinit = 1
+  AnalogControllerConfigurationEventListenerInterface__clinit = 0 : exit func
+  AnalogControllerConfigurationEventListenerInterface__clinit = 0
+end
+

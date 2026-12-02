@@ -1,0 +1,11 @@
+REM jpackage org.allbinary.game.ai
+REM jinterface ArtificialIntelligenceInterfaceFactoryInterface
+REM jabstract ArtificialIntelligenceInterfaceFactoryInterface getInstance_3
+REM jglobal ArtificialIntelligenceInterfaceFactoryInterface__sinit 0
+func ArtificialIntelligenceInterfaceFactoryInterface__clinit()
+  if (ArtificialIntelligenceInterfaceFactoryInterface__sinit <> 0) then ArtificialIntelligenceInterfaceFactoryInterface__clinit = 0 : exit func
+  ArtificialIntelligenceInterfaceFactoryInterface__sinit = 1
+  ArtificialIntelligenceInterfaceFactoryInterface__clinit = 0 : exit func
+  ArtificialIntelligenceInterfaceFactoryInterface__clinit = 0
+end
+

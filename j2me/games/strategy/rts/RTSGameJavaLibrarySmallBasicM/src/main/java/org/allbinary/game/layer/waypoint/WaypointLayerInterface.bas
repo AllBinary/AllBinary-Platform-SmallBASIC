@@ -1,0 +1,32 @@
+REM jpackage org.allbinary.game.layer.waypoint
+REM jinterface WaypointLayerInterface
+REM jabstract WaypointLayerInterface init_2
+REM jabstract WaypointLayerInterface getMoveOutOfBuildAreaPath_1
+REM jabstract WaypointLayerInterface setClosestGeographicMapCellHistory_1
+REM jabstract WaypointLayerInterface teleportTo_1
+REM jabstract WaypointLayerInterface setLoad_1
+REM jabstract WaypointLayerInterface getSurroundingGeographicMapCellPositionList_0
+REM jabstract WaypointLayerInterface isSelected_0
+REM jabstract WaypointLayerInterface shouldAddWaypointFromBuilding_0
+REM jabstract WaypointLayerInterface isShowMoreCaptionStates_0
+REM jabstract WaypointLayerInterface trackTo_1
+REM jabstract WaypointLayerInterface trackToDXY_2
+REM jabstract WaypointLayerInterface buildingChase_2
+REM jabstract WaypointLayerInterface getTrackingEvent_0
+REM jabstract WaypointLayerInterface allStop_0
+REM jabstract WaypointLayerInterface isWaypointListEmptyOrOnlyTargets_0
+REM jabstract WaypointLayerInterface getCurrentGeographicMapCellPosition_0
+REM jabstract WaypointLayerInterface getTopLeftGeographicMapCellPosition_0
+REM jabstract WaypointLayerInterface getCaptionAnimationHelper_0
+REM jabstract WaypointLayerInterface getWaypointBehavior_0
+REM jabstract WaypointLayerInterface getWaypointLogHelper_0
+REM jabstract WaypointLayerInterface getWaypoint2LogHelper_0
+REM jabstract WaypointLayerInterface getWaypointRunnableLogHelper_0
+REM jglobal WaypointLayerInterface__sinit 0
+func WaypointLayerInterface__clinit()
+  if (WaypointLayerInterface__sinit <> 0) then WaypointLayerInterface__clinit = 0 : exit func
+  WaypointLayerInterface__sinit = 1
+  WaypointLayerInterface__clinit = 0 : exit func
+  WaypointLayerInterface__clinit = 0
+end
+

@@ -1,0 +1,11 @@
+REM jpackage org.allbinary.logic.visual.transform.info.objectConfig.generator
+REM jinterface TransformInfoObjectConfigGeneratorFactoryInterface
+REM jabstract TransformInfoObjectConfigGeneratorFactoryInterface getInstance_1
+REM jglobal TransformInfoObjectConfigGeneratorFactoryInterface__sinit 0
+func TransformInfoObjectConfigGeneratorFactoryInterface__clinit()
+  if (TransformInfoObjectConfigGeneratorFactoryInterface__sinit <> 0) then TransformInfoObjectConfigGeneratorFactoryInterface__clinit = 0 : exit func
+  TransformInfoObjectConfigGeneratorFactoryInterface__sinit = 1
+  TransformInfoObjectConfigGeneratorFactoryInterface__clinit = 0 : exit func
+  TransformInfoObjectConfigGeneratorFactoryInterface__clinit = 0
+end
+
