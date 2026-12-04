@@ -1,4 +1,4 @@
-                             AllBinary Platform SmallBASIC
+                             AllBinary Platform SmallBASIC (Beginner's All-Purpose Symbolic Instruction Code)
 
 What is it?
 
