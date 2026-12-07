@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 
-# Checks the SmallBASIC files the SmallBASIC converter generated. The SmallBASIC files are the Goose converter's output
+# Own converter and runtime (2026-12): the SmallBASIC files now come from the SmallBASIC converter's own XSL (converter/smallbasic),
+# not from the Goose output translated as said below, and the runtime class files in worksmallbasic J2SEForSmallBasicLibrarySmallBasicM are
+# SmallBASIC source (the Goose route that first made them is retired: planned_language_build/smallbasic/retired_goose_route).
+# Checks the SmallBASIC files the SmallBASIC converter generated. The SmallBASIC files were once the Goose converter's output
 # translated to SmallBASIC, so a project is one program like Goose: the hand written runtime, the SmallBASIC sources of the
 # dependencies (META-INF/smallbasic/src of their jars) and this project are copied to one tree and
 # SmallBasicProgramGenerator writes jprogram.bas (the main program, arrays, globals, the runtime, every file, method
@@ -41,13 +44,13 @@ if [ ! -d "$source_dir" ]; then
     exit 0
 fi
 
-# The generator (SmallBasicProgramGenerator with the translator's literal helpers and the reserved names) compiled once
-# into a cache folder named by the MD5 of its sources
-key="$(cat "$sources/SmallBasicProgramGenerator.java" "$sources/GooseToSmallBasicTranslator.java" "$sources/SmallBasicReservedNames.java" | md5sum | cut -c1-12)"
+# The generator (SmallBasicProgramGenerator with its literal helpers SmallBasicLiterals and the reserved names) compiled once
+# into a cache folder named by the MD5 of its sources (ownconv b26: the Goose route translator is no longer compiled)
+key="$(cat "$sources/SmallBasicProgramGenerator.java" "$sources/SmallBasicLiterals.java" "$sources/SmallBasicReservedNames.java" | md5sum | cut -c1-12)"
 classes="/tmp/smallbasic_generator_$key"
 if [ ! -f "$classes/done" ]; then
     staging="$(mktemp -d /tmp/smallbasic_generator_stagingXXXXXX)"
-    javac -nowarn -d "$(cygpath -m "$staging")" "$sources/SmallBasicReservedNames.java" "$sources/GooseToSmallBasicTranslator.java" "$sources/SmallBasicProgramGenerator.java" || { echo "SmallBASIC generator compile failed"; exit 1; }
+    javac -nowarn -d "$(cygpath -m "$staging")" "$sources/SmallBasicReservedNames.java" "$sources/SmallBasicLiterals.java" "$sources/SmallBasicProgramGenerator.java" || { echo "SmallBASIC generator compile failed"; exit 1; }
     touch "$staging/done"
     mv "$staging" "$classes" 2>/dev/null || true
 fi
