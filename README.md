@@ -26,3 +26,9 @@ Travis Berthelot travisberthelot@allbinary.com
 ## Instructions
 
 Use the instructions from https://github.com/AllBinary/AllBinary-Platform
+
+<!-- polyglot-cards -->
+## Language Honors
+
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/NicholasChristopoulos_SmallBASIC.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/NicholasChristopoulos_SmallBASIC.png" width="400" alt="Nicholas Christopoulos — SmallBASIC"></a>
+<!-- /polyglot-cards -->
